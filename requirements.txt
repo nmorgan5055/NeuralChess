@@ -1,0 +1,5 @@
+torch>=2.1
+chess>=1.10
+numpy>=1.24
+zstandard>=0.22   # only needed to read .pgn.zst files directly
+pytest>=7         # tests
